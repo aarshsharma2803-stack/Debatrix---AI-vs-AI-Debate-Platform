@@ -1,4 +1,4 @@
-# 🎭 Debatrix Arena
+# Debatrix Arena
 
 **AI vs AI Debate Platform — Powered by Local LLMs**
 
@@ -8,7 +8,7 @@ Built for **NVIDIA GTC 2026**
 
 ---
 
-## ✨ Features
+## Features
 
 - **Real-time AI Debates** — Two LLMs argue FOR and AGAINST any topic across 3 rounds (Opening, Rebuttals, Closing)
 - **Live Streaming** — Token-by-token text streaming with real-time duplicate detection
@@ -18,7 +18,7 @@ Built for **NVIDIA GTC 2026**
 - **Smart Dedup** — Streaming + post-processing deduplication stops small model repetition loops
 - **Beautiful UI** — Dark-themed React frontend with Framer Motion animations
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌──────────────┐     WebSocket      ┌──────────────┐
@@ -38,13 +38,13 @@ Built for **NVIDIA GTC 2026**
                                    └──────────────┘
 ```
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Python 3.10+**
 - **Node.js 18+**
 - **Ollama** — [Download here](https://ollama.com)
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the repo
 
@@ -114,7 +114,7 @@ Environment variables (optional):
 | `MODEL_B` | `gemma2:2b` | Debater B model |
 | `MODEL_JUDGE` | `phi3:mini` | Judge model |
 
-## 🧠 How Deduplication Works
+## How Deduplication Works
 
 Small local models (2B–8B) tend to repeat themselves. Debatrix uses a **3-layer dedup system**:
 
@@ -122,7 +122,7 @@ Small local models (2B–8B) tend to repeat themselves. Debatrix uses a **3-laye
 2. **Post-Processing** — Runs 3 passes to remove any repeated phrases (length 2–15 words) that slipped through
 3. **Frontend Safety Net** — On `turn_complete`, the server's clean `full_text` replaces any accumulated chunks
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
