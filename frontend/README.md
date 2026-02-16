@@ -1,10 +1,8 @@
 # Debatrix Arena
 
-**AI vs AI Debate Platform — Powered by Local LLMs**
+**AI vs AI Debate Platform - Powered by Local LLMs**
 
 Watch local AI models go head-to-head in real-time debates with live text streaming, TTS audio, and an AI judge delivering detailed verdicts. 100% local, 100% private.
-
-Built for **NVIDIA GTC 2026**
 
 ---
 
